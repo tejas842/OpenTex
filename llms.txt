@@ -1,0 +1,27 @@
+# OpenTex
+
+> OpenTex is a free, mobile-first Class 10 Maharashtra State Board (MSBSHSE SSC) study material platform hosted at https://opentex.vercel.app.
+
+## Subjects & Direct URLs
+
+- [English (My English Coursebook)](https://opentex.vercel.app/english/): Workshop, Grammar, Appreciation, Previous Year Question Papers (22 chapters)
+- [Marathi (मराठी कुमारभारती)](https://opentex.vercel.app/marathi/): Swadhyay, Vyakran, Rasgrahan (24 chapters)
+- [Hindi (हिंदी लोकभारती)](https://opentex.vercel.app/hindi/): Swadhyay, Vyakran (22 chapters)
+- [Math-I (Algebra (Mathematics Part 1))](https://opentex.vercel.app/math1/): Videos (6 chapters)
+- [Math-II (Geometry (Mathematics Part 2))](https://opentex.vercel.app/math2/): Videos (7 chapters)
+- [Science-I (Science & Technology Part 1)](https://opentex.vercel.app/science1/): Videos, Exercise, Notes (10 chapters)
+- [Science-II (Science & Technology Part 2)](https://opentex.vercel.app/science2/): Videos, Exercise, Notes (10 chapters)
+- [Bhugol (भूगोल (Geography))](https://opentex.vercel.app/bhugol/): Swadhyay, Notes, Maps, Previous Year Question Papers (9 chapters)
+- [Itihas (इतिहास व राज्यशास्त्र)](https://opentex.vercel.app/itihas/): Swadhyay, Notes, Previous Year Question Papers (14 chapters)
+
+## Direct PDF URL Pattern
+
+PDF files are served directly under each subject directory for preview, download, and sharing, for example:
+- `https://opentex.vercel.app/english/1.5_Workshop.pdf`
+- `https://opentex.vercel.app/marathi/1_Swadhyay.pdf`
+- `https://opentex.vercel.app/science1/1_Notes.pdf`
+
+## Machine-Readable Index
+
+- Master Index JSON: `https://opentex.vercel.app/data/main.json`
+- Sitemap: `https://opentex.vercel.app/sitemap.xml`

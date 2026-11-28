@@ -1,0 +1,266 @@
+{
+  "id": "science2",
+  "name": "Science-II",
+  "nativeName": "Science & Technology Part 2",
+  "description": "Class 10 Maharashtra State Board Science Part 2 chapter-wise video lectures, exercise solutions, and concise PDF notes.",
+  "categories": [
+    {
+      "id": "videos",
+      "name": "Videos",
+      "items": [
+        {
+          "id": "s2-vid-1",
+          "chapter": "Ch 1",
+          "title": "Heredity and Evolution",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-2",
+          "chapter": "Ch 2",
+          "title": "Life Processes in Living Organisms Part - 1",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-3",
+          "chapter": "Ch 3",
+          "title": "Life Processes in Living Organisms Part - 2",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-4",
+          "chapter": "Ch 4",
+          "title": "Environmental Management",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-5",
+          "chapter": "Ch 5",
+          "title": "Towards Green Energy",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-6",
+          "chapter": "Ch 6",
+          "title": "Animal Classification",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-7",
+          "chapter": "Ch 7",
+          "title": "Introduction to Microbiology",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-8",
+          "chapter": "Ch 8",
+          "title": "Cell Biology and Biotechnology",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-9",
+          "chapter": "Ch 9",
+          "title": "Social Health",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s2-vid-10",
+          "chapter": "Ch 10",
+          "title": "Disaster Management",
+          "meta": "Science-II • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "name": "Exercise",
+      "items": [
+        {
+          "id": "s2-ex-1",
+          "chapter": "Ch 1",
+          "title": "Heredity and Evolution",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/1_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-2",
+          "chapter": "Ch 2",
+          "title": "Life Processes in Living Organisms Part - 1",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/2_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-3",
+          "chapter": "Ch 3",
+          "title": "Life Processes in Living Organisms Part - 2",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/3_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-4",
+          "chapter": "Ch 4",
+          "title": "Environmental Management",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/4_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-5",
+          "chapter": "Ch 5",
+          "title": "Towards Green Energy",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/5_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-6",
+          "chapter": "Ch 6",
+          "title": "Animal Classification",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/6_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-7",
+          "chapter": "Ch 7",
+          "title": "Introduction to Microbiology",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/7_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-8",
+          "chapter": "Ch 8",
+          "title": "Cell Biology and Biotechnology",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/8_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-9",
+          "chapter": "Ch 9",
+          "title": "Social Health",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/9_Exercise.pdf"
+        },
+        {
+          "id": "s2-ex-10",
+          "chapter": "Ch 10",
+          "title": "Disaster Management",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science2/10_Exercise.pdf"
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "items": [
+        {
+          "id": "s2-nt-1",
+          "chapter": "Ch 1",
+          "title": "Heredity and Evolution",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/1_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-2",
+          "chapter": "Ch 2",
+          "title": "Life Processes in Living Organisms Part - 1",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/2_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-3",
+          "chapter": "Ch 3",
+          "title": "Life Processes in Living Organisms Part - 2",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/3_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-4",
+          "chapter": "Ch 4",
+          "title": "Environmental Management",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/4_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-5",
+          "chapter": "Ch 5",
+          "title": "Towards Green Energy",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/5_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-6",
+          "chapter": "Ch 6",
+          "title": "Animal Classification",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/6_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-7",
+          "chapter": "Ch 7",
+          "title": "Introduction to Microbiology",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/7_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-8",
+          "chapter": "Ch 8",
+          "title": "Cell Biology and Biotechnology",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/8_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-9",
+          "chapter": "Ch 9",
+          "title": "Social Health",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/9_Notes.pdf"
+        },
+        {
+          "id": "s2-nt-10",
+          "chapter": "Ch 10",
+          "title": "Disaster Management",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science2/10_Notes.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "math2",
+  "name": "Math-II",
+  "nativeName": "Mathematics Part 2 — Geometry",
+  "description": "Class 10 Maharashtra State Board Geometry (Maths Part 2) chapter-wise YouTube video lectures.",
+  "categories": [
+    {
+      "id": "videos",
+      "name": "Videos",
+      "items": [
+        {
+          "id": "m2-vid-1",
+          "chapter": "Ch 1",
+          "title": "Similarity",
+          "meta": "Geometry • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m2-vid-2",
+          "chapter": "Ch 2",
+          "title": "Pythagoras Theorem",
+          "meta": "Geometry • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m2-vid-3",
+          "chapter": "Ch 3",
+          "title": "Circle",
+          "meta": "Geometry • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m2-vid-4",
+          "chapter": "Ch 4",
+          "title": "Geometric Constructions",
+          "meta": "Geometry • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m2-vid-5",
+          "chapter": "Ch 5",
+          "title": "Coordinate Geometry",
+          "meta": "Geometry • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m2-vid-6",
+          "chapter": "Ch 6",
+          "title": "Trigonometry",
+          "meta": "Geometry • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m2-vid-7",
+          "chapter": "Ch 7",
+          "title": "Mensuration",
+          "meta": "Geometry • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": "hindi",
+  "name": "Hindi",
+  "nativeName": "हिंदी लोकभारती (कक्षा १०)",
+  "description": "Class 10 Maharashtra State Board Hindi Lokbharati chapter-wise Swadhyay and Vyakran PDF notes.",
+  "categories": [
+    {
+      "id": "swadhyay",
+      "name": "Swadhyay",
+      "items": [
+        {
+          "id": "hin-sw-1-1",
+          "chapter": "1.1",
+          "title": "भारत महिमा",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.1_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-2",
+          "chapter": "1.2",
+          "title": "लक्ष्मी",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.2_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-3",
+          "chapter": "1.3",
+          "title": "वाह रे ! हमदर्द",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.3_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-4",
+          "chapter": "1.4",
+          "title": "मन (पूरक पठन)",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.4_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-5",
+          "chapter": "1.5",
+          "title": "गोवा : जैसा मैंने देखा",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.5_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-6",
+          "chapter": "1.6",
+          "title": "गिरिधर नागर",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.6_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-7",
+          "chapter": "1.7",
+          "title": "खुला आकाश (पूरक पठन)",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.7_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-8",
+          "chapter": "1.8",
+          "title": "गजल",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.8_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-9",
+          "chapter": "1.9",
+          "title": "रीढ़ की हड्डी",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.9_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-10",
+          "chapter": "1.10",
+          "title": "ठेस (पूरक पठन)",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.10_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-1-11",
+          "chapter": "1.11",
+          "title": "कृषक का गान",
+          "meta": "पहली इकाई",
+          "type": "pdf",
+          "url": "hindi/1.11_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-1",
+          "chapter": "2.1",
+          "title": "बरषहिं जलद",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.1_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-2",
+          "chapter": "2.2",
+          "title": "दो लघुकथाएँ (पूरक पठन)",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.2_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-3",
+          "chapter": "2.3",
+          "title": "श्रम साधना",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.3_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-4",
+          "chapter": "2.4",
+          "title": "छापा",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.4_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-5",
+          "chapter": "2.5",
+          "title": "ईमानदारी की प्रतिमूर्ति",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.5_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-6",
+          "chapter": "2.6",
+          "title": "हम इस धरती की संतति हैं (पूरक पठन)",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.6_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-7",
+          "chapter": "2.7",
+          "title": "महिला आश्रम",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.7_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-8",
+          "chapter": "2.8",
+          "title": "अपनी गंध नहीं बेचूँगा",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.8_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-9",
+          "chapter": "2.9",
+          "title": "जब तक जिंदा रहूँ, लिखता रहूँ",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.9_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-10",
+          "chapter": "2.10",
+          "title": "बूढ़ी काकी (पूरक पठन)",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.10_Swadhyay.pdf"
+        },
+        {
+          "id": "hin-sw-2-11",
+          "chapter": "2.11",
+          "title": "समता की ओर",
+          "meta": "दूसरी इकाई",
+          "type": "pdf",
+          "url": "hindi/2.11_Swadhyay.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vyakran",
+      "name": "Vyakran",
+      "items": [
+        {
+          "id": "hin-vy-v1",
+          "chapter": "V1",
+          "title": "शब्द भेद (संज्ञा, सर्वनाम, विशेषण) व अव्यय",
+          "meta": "व्याकरण",
+          "type": "pdf",
+          "url": "hindi/Vyakran_Shabd_Bhed.pdf"
+        },
+        {
+          "id": "hin-vy-v2",
+          "chapter": "V2",
+          "title": "संधि और उसके भेद",
+          "meta": "व्याकरण",
+          "type": "pdf",
+          "url": "hindi/Vyakran_Sandhi.pdf"
+        },
+        {
+          "id": "hin-vy-v3",
+          "chapter": "V3",
+          "title": "सहायक क्रिया व प्रेरणार्थक क्रिया",
+          "meta": "व्याकरण",
+          "type": "pdf",
+          "url": "hindi/Vyakran_Kriya.pdf"
+        },
+        {
+          "id": "hin-vy-v4",
+          "chapter": "V4",
+          "title": "काल परिवर्तन",
+          "meta": "व्याकरण",
+          "type": "pdf",
+          "url": "hindi/Vyakran_Kaal.pdf"
+        },
+        {
+          "id": "hin-vy-v5",
+          "chapter": "V5",
+          "title": "वाक्य के भेद व वाक्य शुद्धीकरण",
+          "meta": "व्याकरण",
+          "type": "pdf",
+          "url": "hindi/Vyakran_Vakya.pdf"
+        },
+        {
+          "id": "hin-vy-v6",
+          "chapter": "V6",
+          "title": "मुहावरे और विरामचिह्न",
+          "meta": "व्याकरण",
+          "type": "pdf",
+          "url": "hindi/Vyakran_Muhavare.pdf"
+        },
+        {
+          "id": "hin-vy-v7",
+          "chapter": "V7",
+          "title": "उपयोजित लेखन (पत्र, वृत्तांत, विज्ञापन, कहानी, निबंध)",
+          "meta": "व्याकरण",
+          "type": "pdf",
+          "url": "hindi/Vyakran_Upayojit_Lekhan.pdf"
+        }
+      ]
+    }
+  ]
+}

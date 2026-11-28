@@ -1,0 +1,62 @@
+{
+  "id": "math1",
+  "name": "Math-I",
+  "nativeName": "Mathematics Part 1 — Algebra",
+  "description": "Class 10 Maharashtra State Board Algebra (Maths Part 1) chapter-wise YouTube video lectures.",
+  "categories": [
+    {
+      "id": "videos",
+      "name": "Videos",
+      "items": [
+        {
+          "id": "m1-vid-1",
+          "chapter": "Ch 1",
+          "title": "Linear Equations in Two Variables",
+          "meta": "Algebra • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m1-vid-2",
+          "chapter": "Ch 2",
+          "title": "Quadratic Equations",
+          "meta": "Algebra • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m1-vid-3",
+          "chapter": "Ch 3",
+          "title": "Arithmetic Progression",
+          "meta": "Algebra • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m1-vid-4",
+          "chapter": "Ch 4",
+          "title": "Financial Planning",
+          "meta": "Algebra • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m1-vid-5",
+          "chapter": "Ch 5",
+          "title": "Probability",
+          "meta": "Algebra • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "m1-vid-6",
+          "chapter": "Ch 6",
+          "title": "Statistics",
+          "meta": "Algebra • Full Chapter",
+          "type": "video",
+          "youtubeId": ""
+        }
+      ]
+    }
+  ]
+}

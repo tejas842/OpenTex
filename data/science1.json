@@ -1,0 +1,266 @@
+{
+  "id": "science1",
+  "name": "Science-I",
+  "nativeName": "Science & Technology Part 1",
+  "description": "Class 10 Maharashtra State Board Science Part 1 chapter-wise video lectures, exercise solutions, and concise PDF notes.",
+  "categories": [
+    {
+      "id": "videos",
+      "name": "Videos",
+      "items": [
+        {
+          "id": "s1-vid-1",
+          "chapter": "Ch 1",
+          "title": "Gravitation",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-2",
+          "chapter": "Ch 2",
+          "title": "Periodic Classification of Elements",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-3",
+          "chapter": "Ch 3",
+          "title": "Chemical Reactions and Equations",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-4",
+          "chapter": "Ch 4",
+          "title": "Effects of Electric Current",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-5",
+          "chapter": "Ch 5",
+          "title": "Heat",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-6",
+          "chapter": "Ch 6",
+          "title": "Refraction of Light",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-7",
+          "chapter": "Ch 7",
+          "title": "Lenses",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-8",
+          "chapter": "Ch 8",
+          "title": "Metallurgy",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-9",
+          "chapter": "Ch 9",
+          "title": "Carbon Compounds",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        },
+        {
+          "id": "s1-vid-10",
+          "chapter": "Ch 10",
+          "title": "Space Missions",
+          "meta": "Science-I • Video Lecture",
+          "type": "video",
+          "youtubeId": ""
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "name": "Exercise",
+      "items": [
+        {
+          "id": "s1-ex-1",
+          "chapter": "Ch 1",
+          "title": "Gravitation",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/1_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-2",
+          "chapter": "Ch 2",
+          "title": "Periodic Classification of Elements",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/2_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-3",
+          "chapter": "Ch 3",
+          "title": "Chemical Reactions and Equations",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/3_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-4",
+          "chapter": "Ch 4",
+          "title": "Effects of Electric Current",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/4_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-5",
+          "chapter": "Ch 5",
+          "title": "Heat",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/5_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-6",
+          "chapter": "Ch 6",
+          "title": "Refraction of Light",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/6_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-7",
+          "chapter": "Ch 7",
+          "title": "Lenses",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/7_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-8",
+          "chapter": "Ch 8",
+          "title": "Metallurgy",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/8_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-9",
+          "chapter": "Ch 9",
+          "title": "Carbon Compounds",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/9_Exercise.pdf"
+        },
+        {
+          "id": "s1-ex-10",
+          "chapter": "Ch 10",
+          "title": "Space Missions",
+          "meta": "Exercise Solutions",
+          "type": "pdf",
+          "url": "science1/10_Exercise.pdf"
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "items": [
+        {
+          "id": "s1-nt-1",
+          "chapter": "Ch 1",
+          "title": "Gravitation",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/1_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-2",
+          "chapter": "Ch 2",
+          "title": "Periodic Classification of Elements",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/2_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-3",
+          "chapter": "Ch 3",
+          "title": "Chemical Reactions and Equations",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/3_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-4",
+          "chapter": "Ch 4",
+          "title": "Effects of Electric Current",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/4_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-5",
+          "chapter": "Ch 5",
+          "title": "Heat",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/5_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-6",
+          "chapter": "Ch 6",
+          "title": "Refraction of Light",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/6_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-7",
+          "chapter": "Ch 7",
+          "title": "Lenses",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/7_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-8",
+          "chapter": "Ch 8",
+          "title": "Metallurgy",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/8_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-9",
+          "chapter": "Ch 9",
+          "title": "Carbon Compounds",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/9_Notes.pdf"
+        },
+        {
+          "id": "s1-nt-10",
+          "chapter": "Ch 10",
+          "title": "Space Missions",
+          "meta": "Revision Notes",
+          "type": "pdf",
+          "url": "science1/10_Notes.pdf"
+        }
+      ]
+    }
+  ]
+}

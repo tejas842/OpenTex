@@ -1,0 +1,27 @@
+{
+  "name": "OpenTex \u2014 Class 10 SSC Study Material",
+  "short_name": "OpenTex",
+  "description": "Minimal monochrome Class 10 Maharashtra State Board study hub for PDFs, Notes, Swadhyay, Workshop, PYQs, and Videos.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

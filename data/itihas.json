@@ -1,0 +1,266 @@
+{
+  "id": "itihas",
+  "name": "Itihas",
+  "nativeName": "इतिहास व राज्यशास्त्र (इयत्ता १० वी)",
+  "description": "Class 10 Maharashtra State Board Itihas va Rajyashastra (History & Political Science) chapter-wise Swadhyay, Notes, and PYQs.",
+  "categories": [
+    {
+      "id": "swadhyay",
+      "name": "Swadhyay",
+      "items": [
+        {
+          "id": "it-sw-1-1",
+          "chapter": "1.1",
+          "title": "इतिहासलेखन : पाश्चात्त्य परंपरा",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.1_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-1-2",
+          "chapter": "1.2",
+          "title": "इतिहासलेखन : भारतीय परंपरा",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.2_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-1-3",
+          "chapter": "1.3",
+          "title": "उपयोजित इतिहास",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.3_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-1-4",
+          "chapter": "1.4",
+          "title": "भारतीय कलांचा इतिहास",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.4_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-1-5",
+          "chapter": "1.5",
+          "title": "प्रसारमाध्यमे आणि इतिहास",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.5_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-1-6",
+          "chapter": "1.6",
+          "title": "मनोरंजनाची माध्यमे आणि इतिहास",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.6_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-1-7",
+          "chapter": "1.7",
+          "title": "खेळ आणि इतिहास",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.7_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-1-8",
+          "chapter": "1.8",
+          "title": "पर्यटन आणि इतिहास",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.8_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-1-9",
+          "chapter": "1.9",
+          "title": "ऐतिहासिक ठेव्यांचे जतन",
+          "meta": "इतिहास",
+          "type": "pdf",
+          "url": "itihas/1.9_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-2-1",
+          "chapter": "2.1",
+          "title": "संविधानाची वाटचाल",
+          "meta": "राज्यशास्त्र",
+          "type": "pdf",
+          "url": "itihas/2.1_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-2-2",
+          "chapter": "2.2",
+          "title": "निवडणूक प्रक्रिया",
+          "meta": "राज्यशास्त्र",
+          "type": "pdf",
+          "url": "itihas/2.2_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-2-3",
+          "chapter": "2.3",
+          "title": "राजकीय पक्ष",
+          "meta": "राज्यशास्त्र",
+          "type": "pdf",
+          "url": "itihas/2.3_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-2-4",
+          "chapter": "2.4",
+          "title": "सामाजिक व राजकीय चळवळी",
+          "meta": "राज्यशास्त्र",
+          "type": "pdf",
+          "url": "itihas/2.4_Swadhyay.pdf"
+        },
+        {
+          "id": "it-sw-2-5",
+          "chapter": "2.5",
+          "title": "भारतीय लोकशाहीसमोरील आव्हाने",
+          "meta": "राज्यशास्त्र",
+          "type": "pdf",
+          "url": "itihas/2.5_Swadhyay.pdf"
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "items": [
+        {
+          "id": "it-nt-1-1",
+          "chapter": "1.1",
+          "title": "इतिहासलेखन : पाश्चात्त्य परंपरा",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.1_Notes.pdf"
+        },
+        {
+          "id": "it-nt-1-2",
+          "chapter": "1.2",
+          "title": "इतिहासलेखन : भारतीय परंपरा",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.2_Notes.pdf"
+        },
+        {
+          "id": "it-nt-1-3",
+          "chapter": "1.3",
+          "title": "उपयोजित इतिहास",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.3_Notes.pdf"
+        },
+        {
+          "id": "it-nt-1-4",
+          "chapter": "1.4",
+          "title": "भारतीय कलांचा इतिहास",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.4_Notes.pdf"
+        },
+        {
+          "id": "it-nt-1-5",
+          "chapter": "1.5",
+          "title": "प्रसारमाध्यमे आणि इतिहास",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.5_Notes.pdf"
+        },
+        {
+          "id": "it-nt-1-6",
+          "chapter": "1.6",
+          "title": "मनोरंजनाची माध्यमे आणि इतिहास",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.6_Notes.pdf"
+        },
+        {
+          "id": "it-nt-1-7",
+          "chapter": "1.7",
+          "title": "खेळ आणि इतिहास",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.7_Notes.pdf"
+        },
+        {
+          "id": "it-nt-1-8",
+          "chapter": "1.8",
+          "title": "पर्यटन आणि इतिहास",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.8_Notes.pdf"
+        },
+        {
+          "id": "it-nt-1-9",
+          "chapter": "1.9",
+          "title": "ऐतिहासिक ठेव्यांचे जतन",
+          "meta": "इतिहास • नोट्स",
+          "type": "pdf",
+          "url": "itihas/1.9_Notes.pdf"
+        },
+        {
+          "id": "it-nt-2-1",
+          "chapter": "2.1",
+          "title": "संविधानाची वाटचाल",
+          "meta": "राज्यशास्त्र • नोट्स",
+          "type": "pdf",
+          "url": "itihas/2.1_Notes.pdf"
+        },
+        {
+          "id": "it-nt-2-2",
+          "chapter": "2.2",
+          "title": "निवडणूक प्रक्रिया",
+          "meta": "राज्यशास्त्र • नोट्स",
+          "type": "pdf",
+          "url": "itihas/2.2_Notes.pdf"
+        },
+        {
+          "id": "it-nt-2-3",
+          "chapter": "2.3",
+          "title": "राजकीय पक्ष",
+          "meta": "राज्यशास्त्र • नोट्स",
+          "type": "pdf",
+          "url": "itihas/2.3_Notes.pdf"
+        },
+        {
+          "id": "it-nt-2-4",
+          "chapter": "2.4",
+          "title": "सामाजिक व राजकीय चळवळी",
+          "meta": "राज्यशास्त्र • नोट्स",
+          "type": "pdf",
+          "url": "itihas/2.4_Notes.pdf"
+        },
+        {
+          "id": "it-nt-2-5",
+          "chapter": "2.5",
+          "title": "भारतीय लोकशाहीसमोरील आव्हाने",
+          "meta": "राज्यशास्त्र • नोट्स",
+          "type": "pdf",
+          "url": "itihas/2.5_Notes.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pyq",
+      "name": "Previous Year Question Papers",
+      "items": [
+        {
+          "id": "it-pyq-2025",
+          "chapter": "2025",
+          "title": "SSC Board Question Paper — March 2025",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "itihas/PYQ_March_2025.pdf"
+        },
+        {
+          "id": "it-pyq-2024",
+          "chapter": "2024",
+          "title": "SSC Board Question Paper — March 2024",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "itihas/PYQ_March_2024.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "id": "marathi",
+  "name": "Marathi",
+  "nativeName": "मराठी कुमारभारती (इयत्ता १० वी)",
+  "description": "Class 10 Maharashtra Board Marathi Kumarbharati chapter-wise Swadhyay, Vyakran, and Kavita Rasgrahan PDFs.",
+  "categories": [
+    {
+      "id": "swadhyay",
+      "name": "Swadhyay",
+      "items": [
+        {
+          "id": "mar-sw-1",
+          "chapter": "1",
+          "title": "जय जय हे भारत देशा (गीत)",
+          "meta": "भाग १",
+          "type": "pdf",
+          "url": "marathi/1_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-2",
+          "chapter": "2",
+          "title": "बोलतो मराठी...",
+          "meta": "भाग १",
+          "type": "pdf",
+          "url": "marathi/2_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-3",
+          "chapter": "3",
+          "title": "आजी : कुटुंबाचं आगळ",
+          "meta": "भाग १",
+          "type": "pdf",
+          "url": "marathi/3_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-4",
+          "chapter": "4",
+          "title": "उत्तमलक्षण (संतवाणी)",
+          "meta": "भाग १",
+          "type": "pdf",
+          "url": "marathi/4_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-5",
+          "chapter": "5",
+          "title": "वसंतहृदय चैत्र",
+          "meta": "भाग १",
+          "type": "pdf",
+          "url": "marathi/5_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-s1",
+          "chapter": "S1",
+          "title": "बालसाहित्यिका : गिरिजा कीर (स्थूलवाचन)",
+          "meta": "भाग १",
+          "type": "pdf",
+          "url": "marathi/S1_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-6",
+          "chapter": "6",
+          "title": "वस्तू (कविता)",
+          "meta": "भाग २",
+          "type": "pdf",
+          "url": "marathi/6_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-7",
+          "chapter": "7",
+          "title": "गवताचे पाते",
+          "meta": "भाग २",
+          "type": "pdf",
+          "url": "marathi/7_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-8",
+          "chapter": "8",
+          "title": "वाट पाहताना",
+          "meta": "भाग २",
+          "type": "pdf",
+          "url": "marathi/8_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-9",
+          "chapter": "9",
+          "title": "आश्वासक चित्र (कविता)",
+          "meta": "भाग २",
+          "type": "pdf",
+          "url": "marathi/9_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-10",
+          "chapter": "10",
+          "title": "आप्पांचे पत्र",
+          "meta": "भाग २",
+          "type": "pdf",
+          "url": "marathi/10_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-s2",
+          "chapter": "S2",
+          "title": "मनक्या पेरेन लागा (स्थूलवाचन)",
+          "meta": "भाग २",
+          "type": "pdf",
+          "url": "marathi/S2_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-11",
+          "chapter": "11",
+          "title": "गोष्ट अरुणिमाची",
+          "meta": "भाग ३",
+          "type": "pdf",
+          "url": "marathi/11_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-12",
+          "chapter": "12",
+          "title": "भरतवाक्य (कविता)",
+          "meta": "भाग ३",
+          "type": "pdf",
+          "url": "marathi/12_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-13",
+          "chapter": "13",
+          "title": "कर्ते सुधारक कर्वे",
+          "meta": "भाग ३",
+          "type": "pdf",
+          "url": "marathi/13_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-14",
+          "chapter": "14",
+          "title": "काळे केस",
+          "meta": "भाग ३",
+          "type": "pdf",
+          "url": "marathi/14_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-15",
+          "chapter": "15",
+          "title": "खोद आणखी थोडेसे (कविता)",
+          "meta": "भाग ३",
+          "type": "pdf",
+          "url": "marathi/15_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-s3",
+          "chapter": "S3",
+          "title": "वीरांगना (स्थूलवाचन)",
+          "meta": "भाग ३",
+          "type": "pdf",
+          "url": "marathi/S3_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-16",
+          "chapter": "16",
+          "title": "आकाशी झेप घे रे (कविता)",
+          "meta": "भाग ४",
+          "type": "pdf",
+          "url": "marathi/16_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-17",
+          "chapter": "17",
+          "title": "सोनाली",
+          "meta": "भाग ४",
+          "type": "pdf",
+          "url": "marathi/17_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-18",
+          "chapter": "18",
+          "title": "निर्णय",
+          "meta": "भाग ४",
+          "type": "pdf",
+          "url": "marathi/18_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-19",
+          "chapter": "19",
+          "title": "तू झालास मूक समाजाचा नायक (कविता)",
+          "meta": "भाग ४",
+          "type": "pdf",
+          "url": "marathi/19_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-20",
+          "chapter": "20",
+          "title": "सर्व विश्वचि व्हावे सुखी",
+          "meta": "भाग ४",
+          "type": "pdf",
+          "url": "marathi/20_Swadhyay.pdf"
+        },
+        {
+          "id": "mar-sw-s4",
+          "chapter": "S4",
+          "title": "व्युत्पत्ती कोश (स्थूलवाचन)",
+          "meta": "भाग ४",
+          "type": "pdf",
+          "url": "marathi/S4_Swadhyay.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vyakran",
+      "name": "Vyakran",
+      "items": [
+        {
+          "id": "mar-vy-v1",
+          "chapter": "V1",
+          "title": "समास (Samas)",
+          "meta": "भाषाभ्यास",
+          "type": "pdf",
+          "url": "marathi/Vyakran_Samas.pdf"
+        },
+        {
+          "id": "mar-vy-v2",
+          "chapter": "V2",
+          "title": "अलंकार (Alankar)",
+          "meta": "भाषाभ्यास",
+          "type": "pdf",
+          "url": "marathi/Vyakran_Alankar.pdf"
+        },
+        {
+          "id": "mar-vy-v3",
+          "chapter": "V3",
+          "title": "वृत्त (Vrutta)",
+          "meta": "भाषाभ्यास",
+          "type": "pdf",
+          "url": "marathi/Vyakran_Vrutta.pdf"
+        },
+        {
+          "id": "mar-vy-v4",
+          "chapter": "V4",
+          "title": "शब्दसिद्धी (Shabdasiddhi)",
+          "meta": "भाषाभ्यास",
+          "type": "pdf",
+          "url": "marathi/Vyakran_Shabdasiddhi.pdf"
+        },
+        {
+          "id": "mar-vy-v5",
+          "chapter": "V5",
+          "title": "वाक्यप्रकार व वाक्यरूपांतर",
+          "meta": "भाषाभ्यास",
+          "type": "pdf",
+          "url": "marathi/Vyakran_Vakyaprakar.pdf"
+        },
+        {
+          "id": "mar-vy-v6",
+          "chapter": "V6",
+          "title": "वाक्प्रचार, म्हणी व लेखननियम",
+          "meta": "भाषाभ्यास",
+          "type": "pdf",
+          "url": "marathi/Vyakran_Vakprachar.pdf"
+        },
+        {
+          "id": "mar-vy-v7",
+          "chapter": "V7",
+          "title": "उपयोजित लेखन (पत्र, जाहिरात, बातमी, कथा, निबंध)",
+          "meta": "भाषाभ्यास",
+          "type": "pdf",
+          "url": "marathi/Vyakran_Upayojit_Lekhan.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rasgrahan",
+      "name": "Rasgrahan",
+      "items": [
+        {
+          "id": "mar-rg-1",
+          "chapter": "1",
+          "title": "जय जय हे भारत देशा",
+          "meta": "रसग्रहण",
+          "type": "pdf",
+          "url": "marathi/1_Rasgrahan.pdf"
+        },
+        {
+          "id": "mar-rg-4",
+          "chapter": "4",
+          "title": "उत्तमलक्षण",
+          "meta": "रसग्रहण",
+          "type": "pdf",
+          "url": "marathi/4_Rasgrahan.pdf"
+        },
+        {
+          "id": "mar-rg-6",
+          "chapter": "6",
+          "title": "वस्तू",
+          "meta": "रसग्रहण",
+          "type": "pdf",
+          "url": "marathi/6_Rasgrahan.pdf"
+        },
+        {
+          "id": "mar-rg-9",
+          "chapter": "9",
+          "title": "आश्वासक चित्र",
+          "meta": "रसग्रहण",
+          "type": "pdf",
+          "url": "marathi/9_Rasgrahan.pdf"
+        },
+        {
+          "id": "mar-rg-12",
+          "chapter": "12",
+          "title": "भरतवाक्य",
+          "meta": "रसग्रहण",
+          "type": "pdf",
+          "url": "marathi/12_Rasgrahan.pdf"
+        },
+        {
+          "id": "mar-rg-15",
+          "chapter": "15",
+          "title": "खोद आणखी थोडेसे",
+          "meta": "रसग्रहण",
+          "type": "pdf",
+          "url": "marathi/15_Rasgrahan.pdf"
+        },
+        {
+          "id": "mar-rg-16",
+          "chapter": "16",
+          "title": "आकाशी झेप घे रे",
+          "meta": "रसग्रहण",
+          "type": "pdf",
+          "url": "marathi/16_Rasgrahan.pdf"
+        },
+        {
+          "id": "mar-rg-19",
+          "chapter": "19",
+          "title": "तू झालास मूक समाजाचा नायक",
+          "meta": "रसग्रहण",
+          "type": "pdf",
+          "url": "marathi/19_Rasgrahan.pdf"
+        }
+      ]
+    }
+  ]
+}

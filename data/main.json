@@ -1,0 +1,130 @@
+{
+  "site": {
+    "name": "OpenTex",
+    "tagline": "Class 10 Maharashtra State Board (SSC) Study Material",
+    "description": "Free, minimal, mobile-first Class 10 SSC study hub for Maharashtra State Board students — PDFs, English Workshop, Grammar, Appreciation, Swadhyay, Science Notes, PYQs, and Maths/Science video lectures.",
+    "domain": "https://opentex.vercel.app",
+    "board": "Maharashtra State Board (MSBSHSE) — Std. 10 SSC"
+  },
+  "subjects": [
+    {
+      "id": "english",
+      "name": "English",
+      "nativeName": "My English Coursebook",
+      "shortCode": "EN",
+      "subtitle": "Workshop, Grammar, Appreciation, PYQs",
+      "dataFile": "data/english.json",
+      "path": "english/",
+      "types": [
+        "PDF"
+      ],
+      "chaptersCount": 22
+    },
+    {
+      "id": "marathi",
+      "name": "Marathi",
+      "nativeName": "मराठी कुमारभारती",
+      "shortCode": "MR",
+      "subtitle": "Swadhyay, Vyakran, Rasgrahan",
+      "dataFile": "data/marathi.json",
+      "path": "marathi/",
+      "types": [
+        "PDF"
+      ],
+      "chaptersCount": 24
+    },
+    {
+      "id": "hindi",
+      "name": "Hindi",
+      "nativeName": "हिंदी लोकभारती",
+      "shortCode": "HI",
+      "subtitle": "Swadhyay, Vyakran",
+      "dataFile": "data/hindi.json",
+      "path": "hindi/",
+      "types": [
+        "PDF"
+      ],
+      "chaptersCount": 22
+    },
+    {
+      "id": "math1",
+      "name": "Math-I",
+      "nativeName": "Algebra (Mathematics Part 1)",
+      "shortCode": "M1",
+      "subtitle": "Chapter-wise Video Lectures",
+      "dataFile": "data/math1.json",
+      "path": "math1/",
+      "types": [
+        "Video"
+      ],
+      "chaptersCount": 6
+    },
+    {
+      "id": "math2",
+      "name": "Math-II",
+      "nativeName": "Geometry (Mathematics Part 2)",
+      "shortCode": "M2",
+      "subtitle": "Chapter-wise Video Lectures",
+      "dataFile": "data/math2.json",
+      "path": "math2/",
+      "types": [
+        "Video"
+      ],
+      "chaptersCount": 7
+    },
+    {
+      "id": "science1",
+      "name": "Science-I",
+      "nativeName": "Science & Technology Part 1",
+      "shortCode": "S1",
+      "subtitle": "Videos, Exercise, Notes",
+      "dataFile": "data/science1.json",
+      "path": "science1/",
+      "types": [
+        "Video",
+        "PDF"
+      ],
+      "chaptersCount": 10
+    },
+    {
+      "id": "science2",
+      "name": "Science-II",
+      "nativeName": "Science & Technology Part 2",
+      "shortCode": "S2",
+      "subtitle": "Videos, Exercise, Notes",
+      "dataFile": "data/science2.json",
+      "path": "science2/",
+      "types": [
+        "Video",
+        "PDF"
+      ],
+      "chaptersCount": 10
+    },
+    {
+      "id": "bhugol",
+      "name": "Bhugol",
+      "nativeName": "भूगोल (Geography)",
+      "shortCode": "BG",
+      "subtitle": "Swadhyay, Notes, Maps, PYQs",
+      "dataFile": "data/bhugol.json",
+      "path": "bhugol/",
+      "types": [
+        "PDF"
+      ],
+      "chaptersCount": 9
+    },
+    {
+      "id": "itihas",
+      "name": "Itihas",
+      "nativeName": "इतिहास व राज्यशास्त्र",
+      "shortCode": "IT",
+      "subtitle": "Swadhyay, Notes, PYQs",
+      "dataFile": "data/itihas.json",
+      "path": "itihas/",
+      "types": [
+        "PDF"
+      ],
+      "chaptersCount": 14
+    }
+  ]
+}

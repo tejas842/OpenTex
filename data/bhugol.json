@@ -1,0 +1,208 @@
+{
+  "id": "bhugol",
+  "name": "Bhugol",
+  "nativeName": "भूगोल (इयत्ता १० वी)",
+  "description": "Class 10 Maharashtra State Board Bhugol (Geography) chapter-wise Swadhyay, Notes, Maps, and Previous Year Question Papers.",
+  "categories": [
+    {
+      "id": "swadhyay",
+      "name": "Swadhyay",
+      "items": [
+        {
+          "id": "bg-sw-1",
+          "chapter": "प्र. 1",
+          "title": "क्षेत्रभेट",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/1_Swadhyay.pdf"
+        },
+        {
+          "id": "bg-sw-2",
+          "chapter": "प्र. 2",
+          "title": "स्थान-विस्तार",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/2_Swadhyay.pdf"
+        },
+        {
+          "id": "bg-sw-3",
+          "chapter": "प्र. 3",
+          "title": "प्राकृतिक रचना व जलप्रणाली",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/3_Swadhyay.pdf"
+        },
+        {
+          "id": "bg-sw-4",
+          "chapter": "प्र. 4",
+          "title": "हवामान",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/4_Swadhyay.pdf"
+        },
+        {
+          "id": "bg-sw-5",
+          "chapter": "प्र. 5",
+          "title": "नैसर्गिक वनस्पती व प्राणी",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/5_Swadhyay.pdf"
+        },
+        {
+          "id": "bg-sw-6",
+          "chapter": "प्र. 6",
+          "title": "लोकसंख्या",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/6_Swadhyay.pdf"
+        },
+        {
+          "id": "bg-sw-7",
+          "chapter": "प्र. 7",
+          "title": "मानवी वस्ती",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/7_Swadhyay.pdf"
+        },
+        {
+          "id": "bg-sw-8",
+          "chapter": "प्र. 8",
+          "title": "अर्थव्यवस्था आणि व्यवसाय",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/8_Swadhyay.pdf"
+        },
+        {
+          "id": "bg-sw-9",
+          "chapter": "प्र. 9",
+          "title": "पर्यटन, वाहतूक आणि संदेशवहन",
+          "meta": "स्वाध्याय",
+          "type": "pdf",
+          "url": "bhugol/9_Swadhyay.pdf"
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "items": [
+        {
+          "id": "bg-nt-1",
+          "chapter": "प्र. 1",
+          "title": "क्षेत्रभेट",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/1_Notes.pdf"
+        },
+        {
+          "id": "bg-nt-2",
+          "chapter": "प्र. 2",
+          "title": "स्थान-विस्तार",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/2_Notes.pdf"
+        },
+        {
+          "id": "bg-nt-3",
+          "chapter": "प्र. 3",
+          "title": "प्राकृतिक रचना व जलप्रणाली",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/3_Notes.pdf"
+        },
+        {
+          "id": "bg-nt-4",
+          "chapter": "प्र. 4",
+          "title": "हवामान",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/4_Notes.pdf"
+        },
+        {
+          "id": "bg-nt-5",
+          "chapter": "प्र. 5",
+          "title": "नैसर्गिक वनस्पती व प्राणी",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/5_Notes.pdf"
+        },
+        {
+          "id": "bg-nt-6",
+          "chapter": "प्र. 6",
+          "title": "लोकसंख्या",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/6_Notes.pdf"
+        },
+        {
+          "id": "bg-nt-7",
+          "chapter": "प्र. 7",
+          "title": "मानवी वस्ती",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/7_Notes.pdf"
+        },
+        {
+          "id": "bg-nt-8",
+          "chapter": "प्र. 8",
+          "title": "अर्थव्यवस्था आणि व्यवसाय",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/8_Notes.pdf"
+        },
+        {
+          "id": "bg-nt-9",
+          "chapter": "प्र. 9",
+          "title": "पर्यटन, वाहतूक आणि संदेशवहन",
+          "meta": "संक्षिप्त नोट्स",
+          "type": "pdf",
+          "url": "bhugol/9_Notes.pdf"
+        }
+      ]
+    },
+    {
+      "id": "maps",
+      "name": "Maps",
+      "items": [
+        {
+          "id": "bg-map-india",
+          "chapter": "Map 1",
+          "title": "भारत — महत्त्वाचे नकाशा प्रश्न (India Map Practice)",
+          "meta": "Board Map Work",
+          "type": "pdf",
+          "url": "bhugol/India_Maps.pdf"
+        },
+        {
+          "id": "bg-map-brazil",
+          "chapter": "Map 2",
+          "title": "ब्राझील — महत्त्वाचे नकाशा प्रश्न (Brazil Map Practice)",
+          "meta": "Board Map Work",
+          "type": "pdf",
+          "url": "bhugol/Brazil_Maps.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pyq",
+      "name": "Previous Year Question Papers",
+      "items": [
+        {
+          "id": "bg-pyq-2025",
+          "chapter": "2025",
+          "title": "SSC Board Question Paper — March 2025",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "bhugol/PYQ_March_2025.pdf"
+        },
+        {
+          "id": "bg-pyq-2024",
+          "chapter": "2024",
+          "title": "SSC Board Question Paper — March 2024",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "bhugol/PYQ_March_2024.pdf"
+        }
+      ]
+    }
+  ]
+}

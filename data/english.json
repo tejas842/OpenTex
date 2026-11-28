@@ -1,0 +1,320 @@
+{
+  "id": "english",
+  "name": "English",
+  "nativeName": "My English Coursebook (Std. 10)",
+  "description": "Class 10 Maharashtra State Board My English Coursebook chapter-wise Workshop answers, Grammar notes, Poem Appreciation, and Previous Year Question Papers in PDF.",
+  "categories": [
+    {
+      "id": "workshop",
+      "name": "Workshop",
+      "items": [
+        {
+          "id": "eng-ws-1-1",
+          "chapter": "1.1",
+          "title": "A Teenager's Prayer",
+          "meta": "Unit 1",
+          "type": "pdf",
+          "url": "english/1.1_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-1-2",
+          "chapter": "1.2",
+          "title": "An Encounter of a Special Kind",
+          "meta": "Unit 1",
+          "type": "pdf",
+          "url": "english/1.2_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-1-3",
+          "chapter": "1.3",
+          "title": "Basketful of Moonlight",
+          "meta": "Unit 1",
+          "type": "pdf",
+          "url": "english/1.3_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-1-4",
+          "chapter": "1.4",
+          "title": "Be SMART...!",
+          "meta": "Unit 1",
+          "type": "pdf",
+          "url": "english/1.4_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-1-5",
+          "chapter": "1.5",
+          "title": "His First Flight",
+          "meta": "Unit 1",
+          "type": "pdf",
+          "url": "english/1.5_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-2-1",
+          "chapter": "2.1",
+          "title": "You Start Dying Slowly...",
+          "meta": "Unit 2",
+          "type": "pdf",
+          "url": "english/2.1_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-2-2",
+          "chapter": "2.2",
+          "title": "The Boy Who Broke the Bank",
+          "meta": "Unit 2",
+          "type": "pdf",
+          "url": "english/2.2_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-2-3",
+          "chapter": "2.3",
+          "title": "The Twins",
+          "meta": "Unit 2",
+          "type": "pdf",
+          "url": "english/2.3_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-2-4",
+          "chapter": "2.4",
+          "title": "An Epitome of Courage",
+          "meta": "Unit 2",
+          "type": "pdf",
+          "url": "english/2.4_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-2-5",
+          "chapter": "2.5",
+          "title": "Book Review - Swami and Friends",
+          "meta": "Unit 2",
+          "type": "pdf",
+          "url": "english/2.5_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-2-6",
+          "chapter": "2.6",
+          "title": "World Heritage",
+          "meta": "Unit 2",
+          "type": "pdf",
+          "url": "english/2.6_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-3-1",
+          "chapter": "3.1",
+          "title": "If",
+          "meta": "Unit 3",
+          "type": "pdf",
+          "url": "english/3.1_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-3-2",
+          "chapter": "3.2",
+          "title": "A Lesson in Life from a Beggar",
+          "meta": "Unit 3",
+          "type": "pdf",
+          "url": "english/3.2_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-3-3",
+          "chapter": "3.3",
+          "title": "Stopping by Woods on a Snowy Evening",
+          "meta": "Unit 3",
+          "type": "pdf",
+          "url": "english/3.3_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-3-4",
+          "chapter": "3.4",
+          "title": "Let's March!",
+          "meta": "Unit 3",
+          "type": "pdf",
+          "url": "english/3.4_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-3-5",
+          "chapter": "3.5",
+          "title": "The Alchemy of Nature",
+          "meta": "Unit 3",
+          "type": "pdf",
+          "url": "english/3.5_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-4-1",
+          "chapter": "4.1",
+          "title": "The World is Mine",
+          "meta": "Unit 4",
+          "type": "pdf",
+          "url": "english/4.1_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-4-2",
+          "chapter": "4.2",
+          "title": "Bholi",
+          "meta": "Unit 4",
+          "type": "pdf",
+          "url": "english/4.2_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-4-3",
+          "chapter": "4.3",
+          "title": "O Captain! My Captain!",
+          "meta": "Unit 4",
+          "type": "pdf",
+          "url": "english/4.3_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-4-4",
+          "chapter": "4.4",
+          "title": "Unbeatable Super Mom - Mary Kom",
+          "meta": "Unit 4",
+          "type": "pdf",
+          "url": "english/4.4_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-4-5",
+          "chapter": "4.5",
+          "title": "Joan of Arc",
+          "meta": "Unit 4",
+          "type": "pdf",
+          "url": "english/4.5_Workshop.pdf"
+        },
+        {
+          "id": "eng-ws-4-6",
+          "chapter": "4.6",
+          "title": "A Brave Heart Dedicated to Science and Humanity",
+          "meta": "Unit 4",
+          "type": "pdf",
+          "url": "english/4.6_Workshop.pdf"
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "name": "Grammar",
+      "items": [
+        {
+          "id": "eng-gr-g1",
+          "chapter": "G1",
+          "title": "Tenses & Forms of Verbs",
+          "meta": "Language Study",
+          "type": "pdf",
+          "url": "english/Grammar_Tenses.pdf"
+        },
+        {
+          "id": "eng-gr-g2",
+          "chapter": "G2",
+          "title": "Active and Passive Voice",
+          "meta": "Language Study",
+          "type": "pdf",
+          "url": "english/Grammar_Voice.pdf"
+        },
+        {
+          "id": "eng-gr-g3",
+          "chapter": "G3",
+          "title": "Direct and Indirect Speech",
+          "meta": "Language Study",
+          "type": "pdf",
+          "url": "english/Grammar_Speech.pdf"
+        },
+        {
+          "id": "eng-gr-g4",
+          "chapter": "G4",
+          "title": "Types of Clauses",
+          "meta": "Language Study",
+          "type": "pdf",
+          "url": "english/Grammar_Clauses.pdf"
+        },
+        {
+          "id": "eng-gr-g5",
+          "chapter": "G5",
+          "title": "Degrees of Comparison",
+          "meta": "Language Study",
+          "type": "pdf",
+          "url": "english/Grammar_Degrees.pdf"
+        },
+        {
+          "id": "eng-gr-g6",
+          "chapter": "G6",
+          "title": "Figures of Speech",
+          "meta": "Language Study",
+          "type": "pdf",
+          "url": "english/Grammar_Figures_of_Speech.pdf"
+        },
+        {
+          "id": "eng-gr-g7",
+          "chapter": "G7",
+          "title": "Question Tags & Punctuation",
+          "meta": "Language Study",
+          "type": "pdf",
+          "url": "english/Grammar_Question_Tags.pdf"
+        },
+        {
+          "id": "eng-gr-g8",
+          "chapter": "G8",
+          "title": "Language Study (Do as Directed)",
+          "meta": "Language Study",
+          "type": "pdf",
+          "url": "english/Grammar_Do_as_Directed.pdf"
+        }
+      ]
+    },
+    {
+      "id": "appreciation",
+      "name": "Appreciation",
+      "items": [
+        {
+          "id": "eng-ap-all",
+          "chapter": "All 8",
+          "title": "All 8 Poem Appreciations (Units 1–4)",
+          "meta": "5-Mark SSC Board Format",
+          "type": "pdf",
+          "url": "english/All_Poem_Appreciations.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pyq",
+      "name": "Previous Year Question Papers",
+      "items": [
+        {
+          "id": "eng-pyq-1",
+          "chapter": "2025",
+          "title": "SSC Board Question Paper — March 2025",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "english/PYQ_March_2025.pdf"
+        },
+        {
+          "id": "eng-pyq-2",
+          "chapter": "2024",
+          "title": "SSC Board Question Paper — July 2024",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "english/PYQ_July_2024.pdf"
+        },
+        {
+          "id": "eng-pyq-3",
+          "chapter": "2024",
+          "title": "SSC Board Question Paper — March 2024",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "english/PYQ_March_2024.pdf"
+        },
+        {
+          "id": "eng-pyq-4",
+          "chapter": "2023",
+          "title": "SSC Board Question Paper — March 2023",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "english/PYQ_March_2023.pdf"
+        },
+        {
+          "id": "eng-pyq-5",
+          "chapter": "2022",
+          "title": "SSC Board Question Paper — March 2022",
+          "meta": "Board Paper",
+          "type": "pdf",
+          "url": "english/PYQ_March_2022.pdf"
+        }
+      ]
+    }
+  ]
+}
