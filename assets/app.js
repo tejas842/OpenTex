@@ -191,8 +191,8 @@
     if (!exists) {
       body.innerHTML = `
         <div class="modal-fallback">
-          <h3>PDF Not Uploaded Yet</h3>
-          <p>Add this file to your repository to enable instant preview and download:</p>
+          <h3>Comming Soon</h3>
+          <p>This PDF will available shortly.</p>
           <p><code>${escapeHtml(displayPath)}</code></p>
           <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px;">
             <button class="btn" type="button" id="fallback-share">${ICONS.share}<span>Copy Share Link</span></button>
